@@ -1,18 +1,13 @@
 First, we need to create a root folder for our application.
 
-
 `mkdir webapp`
-
 
 Inside of the folder, we need to create <span class="filename">package.json</span> file that will store some meta information about our application. We can create this file by hand but the quickest way is to let <span class="filename">npm</span> handle this initialization for us. 
 
-
 `npm init`
-
 
 This command will trigger a sequence of question about our project such as author name, licence etc... We just keep it blank for now and answer yes to the final question. Once completed, we should see a new file <span class="filename">package.json</span> in our root folder which should contain text like this.
 
-<br><br>
 <i>/package.json</i>
 <pre><code class="JSON">
 {
@@ -34,7 +29,6 @@ Next step is to create a file that will contain a code of our application. We ca
 
 We are using save flag here so that the installed module is automatically included in our project dependencies which can be later used to recreate the project without the need of keeping it. If the installation was successful, we should see this module being added to the dependencies inside of <span class="filename">package.json</span>, which should look like this (note that the version you see in your file may differ from one that is here).
 
-<br><br>
 <i>/package.json</i>
 <pre><code class="JSON">
 {
@@ -105,9 +99,7 @@ app.listen(3000, () => {
 
 Right now, we are ready to start our server. All we need to do is to run is as a normal piece of node code.
 
-<div class="command">
-node app.js
-</div>
+`node app.js`
 
 If everything went well, we should see message <i>Server started on port 4000...</i> being printed in terminal and if we navigate our browser to the correct address <i>http://localhost:3000</i> then we should see an empty page with just one line of text saying <i>Hello Express!!!</i>. If you can see both of the messages, in terminal as well as in the browser then you have one (although very simple) running node server.
 
