@@ -81,7 +81,6 @@ app.listen(3000, () => {
 
 The whole <span class="filename">app.js</span> file should look like this now.
 
-<br><br>
 <i>/app.js</i>
 <pre><code class="JavaScript">
 const express = require('express');
