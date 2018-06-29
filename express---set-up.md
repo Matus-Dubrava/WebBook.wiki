@@ -1,14 +1,14 @@
 First, we need to create a root folder for our application.
 
-<div class="command">
-mkdir webapp
-</div>
+
+`mkdir webapp`
+
 
 Inside of the folder, we need to create <span class="filename">package.json</span> file that will store some meta information about our application. We can create this file by hand but the quickest way is to let <span class="filename">npm</span> handle this initialization for us. 
 
-<div class="command">
-npm init
-</div>
+
+`npm init`
+
 
 This command will trigger a sequence of question about our project such as author name, licence etc... We just keep it blank for now and answer yes to the final question. Once completed, we should see a new file <span class="filename">package.json</span> in our root folder which should contain text like this.
 
@@ -30,9 +30,7 @@ This command will trigger a sequence of question about our project such as autho
 
 Next step is to create a file that will contain a code of our application. We can an arbitrary name for this file but it is usually named <span class="filename">app.js</span> so let's just stick with that. Furthermore we need to install the actual express module which can be done, again, via npm.
 
-<div class="command">
-npm install express --save 
-</div>
+`npm install express --save` 
 
 We are using save flag here so that the installed module is automatically included in our project dependencies which can be later used to recreate the project without the need of keeping it. If the installation was successful, we should see this module being added to the dependencies inside of <span class="filename">package.json</span>, which should look like this (note that the version you see in your file may differ from one that is here).
 
